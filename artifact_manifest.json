@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "artifact_name": "processalert-icde2027-artifact",
+  "packaged_date": "2026-06-03",
+  "description": "Public lightweight supplemental artifact for ProcessAlert ICDE 2027 submission material.",
+  "source_project": "provenance_region_tail_enrichment_icde",
+  "source_project_commit": "7b23ea34be056f36081befdf8ad43ec72201fc2c",
+  "source_worktree_status": {
+    "state": "dirty",
+    "porcelain_entry_count": 54,
+    "note": "Packaging used the current research workspace state, including uncommitted paper-facing report and runner files. The source workspace was not modified.",
+    "sample_entries": [
+      "M docs/decision_log.md",
+      "M paper/latex/main.tex",
+      "M paper/latex/refs.bib",
+      "?? experiments/run_processalert_unified_protocol_grid.py",
+      "?? experiments/run_processalert_cifar100_action_grid.py",
+      "?? experiments/run_processalert_supplemental_audits.py",
+      "?? experiments/build_processalert_downstream_matrix_and_mixed.py",
+      "?? experiments/build_processalert_nature_figures.py",
+      "?? reports/processalert_unified_protocol_grid_seed3407/",
+      "?? reports/processalert_nature_figures_seed3407/"
+    ]
+  },
+  "reproduction_entrypoints": [
+    {
+      "path": "scripts/smoke_test.sh",
+      "purpose": "syntax and packaging smoke check; no data download or training"
+    },
+    {
+      "path": "scripts/reproduce_unified_grid.sh",
+      "purpose": "rebuild unified action/cost grid from prepared score tables; requires opt-in"
+    },
+    {
+      "path": "scripts/reproduce_downstream_closure.sh",
+      "purpose": "rebuild downstream closure summaries or launch fixed-update runner only with explicit opt-in"
+    },
+    {
+      "path": "scripts/build_figures.sh",
+      "purpose": "rebuild paper-facing figures from included compact CSV tables"
+    }
+  ],
+  "included_content": [
+    "README, license, environment files, and public protocol documentation",
+    "ProcessAlert action-layer source modules under experiments/src",
+    "paper-facing action-grid, downstream, ImageNet-100, and figure-building runners under experiments",
+    "public split manifests under experiments/splits",
+    "selected first_report files, compact CSV/Markdown tables, and small figure exports under reports"
+  ],
+  "excluded_content": [
+    "image datasets and extracted dataset trees",
+    "model checkpoints, weights, and feature caches",
+    "raw score caches and large per-window detail tables",
+    "long training logs and run directories",
+    "machine-specific absolute paths and private access material",
+    "remote repository configuration and upload state"
+  ],
+  "privacy_scan": {
+    "date": "2026-06-03",
+    "text_scan_hits": 0,
+    "email_pattern_hits": 0,
+    "notes": "Binary figure exports and the Git database were excluded from text scanning."
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 687
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 634
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1078
+    },
+    {
+      "path": "README.md",
+      "bytes": 3814
+    },
+    {
+      "path": "artifact_manifest.json",
+      "bytes": 16807
+    },
+    {
+      "path": "docs/data_download.md",
+      "bytes": 1790
+    },
+    {
+      "path": "docs/experiment_protocols.md",
+      "bytes": 2805
+    },
+    {
+      "path": "docs/reports_index.md",
+      "bytes": 1575
+    },
+    {
+      "path": "docs/security_and_privacy.md",
+      "bytes": 1025
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 296
+    },
+    {
+      "path": "experiments/build_processalert_downstream_closure.py",
+      "bytes": 33076
+    },
+    {
+      "path": "experiments/build_processalert_downstream_matrix_and_mixed.py",
+      "bytes": 29875
+    },
+    {
+      "path": "experiments/build_processalert_nature_figures.py",
+      "bytes": 37518
+    },
+    {
+      "path": "experiments/build_processalert_paper_figures.py",
+      "bytes": 24864
+    },
+    {
+      "path": "experiments/run_imagenet100_processalert.py",
+      "bytes": 61465
+    },
+    {
+      "path": "experiments/run_processalert_cifar100_action_grid.py",
+      "bytes": 21885
+    },
+    {
+      "path": "experiments/run_processalert_experiment.py",
+      "bytes": 39202
+    },
+    {
+      "path": "experiments/run_processalert_supplemental_audits.py",
+      "bytes": 25411
+    },
+    {
+      "path": "experiments/run_processalert_temporal_downstream.py",
+      "bytes": 78739
+    },
+    {
+      "path": "experiments/run_processalert_unified_protocol_grid.py",
+      "bytes": 33307
+    },
+    {
+      "path": "experiments/splits/cifar100_seed3407_train45000_cal5000.json",
+      "bytes": 539054
+    },
+    {
+      "path": "experiments/splits/cifar100_temporal_strict_v3_seed3407.json",
+      "bytes": 1027387
+    },
+    {
+      "path": "experiments/splits/cifar10_seed3407_train45000_cal5000.json",
+      "bytes": 339032
+    },
+    {
+      "path": "experiments/splits/imagenet100_seed3407_train_cal5000.json",
+      "bytes": 1417930
+    },
+    {
+      "path": "experiments/src/__init__.py",
+      "bytes": 62
+    },
+    {
+      "path": "experiments/src/baselines.py",
+      "bytes": 5083
+    },
+    {
+      "path": "experiments/src/conformal.py",
+      "bytes": 1141
+    },
+    {
+      "path": "experiments/src/data_lake_simulator.py",
+      "bytes": 7328
+    },
+    {
+      "path": "experiments/src/knn_scorer.py",
+      "bytes": 2808
+    },
+    {
+      "path": "experiments/src/metrics.py",
+      "bytes": 9058
+    },
+    {
+      "path": "experiments/src/ood_scores.py",
+      "bytes": 13971
+    },
+    {
+      "path": "experiments/src/region_scan.py",
+      "bytes": 2821
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/run_manifest.json",
+      "bytes": 8237
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/action_costs.csv",
+      "bytes": 62942
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/action_summary.csv",
+      "bytes": 1504
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/action_summary.md",
+      "bytes": 1137
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/control_summary.csv",
+      "bytes": 1
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/protocol_summary.csv",
+      "bytes": 2080
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/sample_level_ood_sanity.csv",
+      "bytes": 829
+    },
+    {
+      "path": "reports/imagenet100_processalert_unified_supplement_seed3407/tables/tail_thresholds.csv",
+      "bytes": 237
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/figures/mixed_temporal_cost_pollution.pdf",
+      "bytes": 17184
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/figures/mixed_temporal_cost_pollution.png",
+      "bytes": 123157
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/first_report.md",
+      "bytes": 6263
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/run_manifest.json",
+      "bytes": 1034
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/downstream_small_matrix.csv",
+      "bytes": 1590
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/downstream_small_matrix.md",
+      "bytes": 1904
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/mixed_temporal_action_costs.csv",
+      "bytes": 5620
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/mixed_temporal_action_costs.md",
+      "bytes": 6738
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/mixed_temporal_event_manifest.csv",
+      "bytes": 1589
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/mixed_temporal_event_manifest.md",
+      "bytes": 1809
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/mixed_temporal_future_region_stats.csv",
+      "bytes": 4829
+    },
+    {
+      "path": "reports/processalert_cifar100_downstream_matrix_mixed_seed3407/tables/mixed_temporal_source_history_stats.csv",
+      "bytes": 933
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/controlled_downstream_result_review.md",
+      "bytes": 2402
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/cost_sensitivity_report.md",
+      "bytes": 2391
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/cost_sensitivity_main.png",
+      "bytes": 165115
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/cost_sensitivity_main.svg",
+      "bytes": 20598
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/processalert_framework.png",
+      "bytes": 564752
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/processalert_framework.svg",
+      "bytes": 31264
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/review_prevention_tradeoff.png",
+      "bytes": 404628
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/review_prevention_tradeoff.svg",
+      "bytes": 25486
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/scenario_action_outcome_matrix.png",
+      "bytes": 313365
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/scenario_action_outcome_matrix.svg",
+      "bytes": 30517
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/scenario_mechanism_matrix.png",
+      "bytes": 519092
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/figures/scenario_mechanism_matrix.svg",
+      "bytes": 47381
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/first_report.md",
+      "bytes": 712
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/fixed_update_budget_note.md",
+      "bytes": 1751
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/run_manifest.json",
+      "bytes": 1852
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/scenario_matrix_report.md",
+      "bytes": 2824
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/tables/cost_sensitivity_comparison.csv",
+      "bytes": 5669
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/tables/cost_sensitivity_components.csv",
+      "bytes": 25428
+    },
+    {
+      "path": "reports/processalert_downstream_closure_seed3407/tables/downstream_scenario_matrix.csv",
+      "bytes": 1867
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig01_protocol_accuracy_heatmap.pdf",
+      "bytes": 19904
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig01_protocol_accuracy_heatmap.png",
+      "bytes": 105689
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig01_protocol_accuracy_heatmap.svg",
+      "bytes": 30929
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig02_method_overall_comparison.pdf",
+      "bytes": 19197
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig02_method_overall_comparison.png",
+      "bytes": 100254
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig02_method_overall_comparison.svg",
+      "bytes": 41839
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig03_pollution_accepted_blocked.pdf",
+      "bytes": 20886
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig03_pollution_accepted_blocked.png",
+      "bytes": 84276
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig03_pollution_accepted_blocked.svg",
+      "bytes": 20325
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig04_p4_persistent_rate_curve.pdf",
+      "bytes": 20305
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig04_p4_persistent_rate_curve.png",
+      "bytes": 87092
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig04_p4_persistent_rate_curve.svg",
+      "bytes": 28742
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig05_budget_sensitivity.pdf",
+      "bytes": 17184
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig05_budget_sensitivity.png",
+      "bytes": 121470
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig05_budget_sensitivity.svg",
+      "bytes": 18225
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig06_cost_sensitivity.pdf",
+      "bytes": 14575
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig06_cost_sensitivity.png",
+      "bytes": 67956
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig06_cost_sensitivity.svg",
+      "bytes": 17969
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig07_downstream_evidence.pdf",
+      "bytes": 18174
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig07_downstream_evidence.png",
+      "bytes": 93934
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig07_downstream_evidence.svg",
+      "bytes": 31853
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig08_mixed_temporal_case.pdf",
+      "bytes": 16564
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig08_mixed_temporal_case.png",
+      "bytes": 81197
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig08_mixed_temporal_case.svg",
+      "bytes": 32352
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig09_audit_ablation_heatmap.pdf",
+      "bytes": 20392
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig09_audit_ablation_heatmap.png",
+      "bytes": 151203
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/figures/fig09_audit_ablation_heatmap.svg",
+      "bytes": 35590
+    },
+    {
+      "path": "reports/processalert_nature_figures_seed3407/first_report.md",
+      "bytes": 6271
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/figures/budget_sensitivity_cost.png",
+      "bytes": 93684
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/figures/p4_future_block_rate_curve.png",
+      "bytes": 65976
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/first_report.md",
+      "bytes": 10328
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/run_manifest.json",
+      "bytes": 1275
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/audit_ablation_summary.csv",
+      "bytes": 3881
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/audit_ablation_summary.md",
+      "bytes": 5387
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/budget_sensitivity_p4.csv",
+      "bytes": 3983
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/budget_sensitivity_p4.md",
+      "bytes": 5179
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/budget_sensitivity_summary.csv",
+      "bytes": 1678
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/budget_sensitivity_summary.md",
+      "bytes": 1891
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/p4_rate_curve_detail.csv",
+      "bytes": 7511
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/p4_rate_curve_overall.csv",
+      "bytes": 1406
+    },
+    {
+      "path": "reports/processalert_supplemental_audit_grid_seed3407/tables/p4_rate_curve_overall.md",
+      "bytes": 1719
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/figures/accepted_blocked_pollution_stacked.png",
+      "bytes": 52790
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/figures/p4_persistent_curve.png",
+      "bytes": 125241
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/figures/protocol_action_accuracy_heatmap.png",
+      "bytes": 156636
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/first_report.md",
+      "bytes": 10597
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/run_manifest.json",
+      "bytes": 1181
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/tables/blockers.csv",
+      "bytes": 33
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/tables/unified_control_summary_knn.csv",
+      "bytes": 1054
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/tables/unified_method_summary_knn.csv",
+      "bytes": 4116
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/tables/unified_p4_curve_knn.csv",
+      "bytes": 1439
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/tables/unified_processalert_by_protocol_knn.csv",
+      "bytes": 4837
+    },
+    {
+      "path": "reports/processalert_unified_protocol_grid_seed3407/tables/unified_protocol_summary_knn.csv",
+      "bytes": 35998
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 137
+    },
+    {
+      "path": "scripts/build_figures.sh",
+      "bytes": 207
+    },
+    {
+      "path": "scripts/reproduce_downstream_closure.sh",
+      "bytes": 2615
+    },
+    {
+      "path": "scripts/reproduce_unified_grid.sh",
+      "bytes": 1268
+    },
+    {
+      "path": "scripts/smoke_test.sh",
+      "bytes": 1674
+    }
+  ]
+}

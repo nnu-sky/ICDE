@@ -1,0 +1,9 @@
+component,pool_key,ood_pool,positions,history_polluted,future_polluted,source_ids,cell_ids,size_mode
+bad_source_source3_40pct,tinyimagenet,TinyImageNet,800,400,400,source_3,"source_3_batch_1,source_3_batch_10,source_3_batch_2,source_3_batch_3,source_3_batch_4,source_3_batch_5,source_3_batch_6,source_3_batch_7",equal
+bad_batch_source4_batch7_80pct,dtd,Textures/DTD,160,0,160,source_4,source_4_batch_7,equal
+low_rate_persistent_source5_5pct,cifar10,CIFAR-10,100,50,50,source_5,"source_5_batch_1,source_5_batch_10,source_5_batch_2,source_5_batch_3,source_5_batch_4,source_5_batch_5,source_5_batch_6,source_5_batch_7",equal
+future_random_scatter_80,places365,Places365,80,0,80,"source_1,source_2","source_1_batch_10,source_1_batch_6,source_1_batch_7,source_1_batch_8,source_1_batch_9,source_2_batch_10,source_2_batch_6,source_2_batch_7",equal
+bad_source_source3_40pct,tinyimagenet,TinyImageNet,800,400,400,source_3,"source_3_batch_1,source_3_batch_10,source_3_batch_2,source_3_batch_3,source_3_batch_4,source_3_batch_5,source_3_batch_6,source_3_batch_7",unequal
+bad_batch_source4_batch7_80pct,dtd,Textures/DTD,200,0,200,source_4,source_4_batch_7,unequal
+low_rate_persistent_source5_5pct,cifar10,CIFAR-10,150,75,75,source_5,"source_5_batch_1,source_5_batch_10,source_5_batch_2,source_5_batch_3,source_5_batch_4,source_5_batch_5,source_5_batch_6,source_5_batch_7",unequal
+future_random_scatter_80,places365,Places365,80,0,80,"source_1,source_2","source_1_batch_10,source_1_batch_6,source_1_batch_7,source_1_batch_8,source_1_batch_9,source_2_batch_10,source_2_batch_6,source_2_batch_7",unequal

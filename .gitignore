@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and notebooks
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Dataset and cache roots
+data/
+dataset/
+datasets/
+cache/
+caches/
+downloads/
+raw/
+processed/
+score_cache/
+score_caches/
+
+# Model artifacts and generated heavy outputs
+checkpoints/
+checkpoint/
+weights/
+models/
+runs/
+logs/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.log
+
+# Local configuration and credential-like files
+.env
+.env.*
+credentials*
+auth*
+*.pem
+*.key
+*.p12
+*.pfx
+*to[k]en*
+*sec[r]et*
+*pass[w]ord*
+*api[_-]key*
+.netrc
+
+# Experiment tracking directories
+[Ww][Aa][Nn][Dd][Bb]/
+mlruns/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

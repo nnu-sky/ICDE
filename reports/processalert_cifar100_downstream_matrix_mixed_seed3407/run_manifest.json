@@ -1,0 +1,28 @@
+{
+  "script": "experiments/build_processalert_downstream_matrix_and_mixed.py",
+  "report_dir": "<SOURCE_PROJECT_ROOT>/reports/processalert_cifar100_downstream_matrix_mixed_seed3407",
+  "closure_dir": "<SOURCE_PROJECT_ROOT>/reports/processalert_downstream_closure_seed3407",
+  "score_table": "<SOURCE_PROJECT_ROOT>/reports/diagnostic_score_distributions_cifar100_seed3407/tables/sample_scores_wide.csv",
+  "reference_table": "<SOURCE_PROJECT_ROOT>/reports/processalert_cifar100_calibration_reference_seed3407/tables/train_reference_scores.csv",
+  "seed": 3407,
+  "id_dataset": "CIFAR-100",
+  "score_column": "kNN",
+  "tau": 0.05,
+  "alpha": 0.01,
+  "sample_budget": 100,
+  "audit_budget": 20,
+  "mixed_components": [
+    "TinyImageNet source_3 40%",
+    "Textures/DTD source_4 batch_7 80%",
+    "CIFAR-10 source_5 persistent 5%",
+    "Places365 future random scatter 80"
+  ],
+  "costs": {
+    "c_img": 1.0,
+    "c_batch": 20.0,
+    "c_source": 50.0,
+    "c_clean": 0.1,
+    "c_bad": 10.0
+  },
+  "elapsed_seconds": 1.9621374607086182
+}

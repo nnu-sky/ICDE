@@ -1,0 +1,6 @@
+ood_key,ood_pool,ood_type,scorer,id_samples,ood_samples,auroc,aupr_out,fpr95,protocol_note
+ssb_hard,SSB-hard,near,kNN,5000,208,0.8194278846153847,0.17094110621457617,0.552,OpenOOD ImageNet-family near-OOD pool; local copy is a subsample.
+ninco,NINCO,near,kNN,5000,5878,0.888654831575366,0.8882445504724588,0.4252,OpenOOD ImageNet-family near-OOD pool; local NINCO OOD class directories.
+inat,iNaturalist,far,kNN,5000,10000,0.95423488,0.9707037079812544,0.1848,OpenOOD ImageNet-family far-OOD pool from local MOS-style iNaturalist.
+textures,Textures/DTD,far,kNN,5000,5640,0.9857741843971632,0.9877328422620945,0.0572,OpenOOD ImageNet-family far-OOD pool; local DTD images.
+openimage_o,OpenImage-O,far,kNN,5000,368,0.9589624999999999,0.6813162244315002,0.1942,OpenOOD ImageNet-family far-OOD pool; local copy is a small subsample.

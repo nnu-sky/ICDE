@@ -1,0 +1,43 @@
+scenario,cost_regime,acceptall_total_cost,globaltopb_total_cost,processalert_total_cost,fullreview_total_cost,processalert_below_fullreview,processalert_below_acceptall,pollution_cost_times_prevented,processalert_governance_cost_side,acceptall_condition_holds
+CIFAR-100 + TinyImageNet bad source 40%,default,4000.0000,3710.0000,310.0000,5000.0000,True,True,4000.0000,310.0000,True
+CIFAR-100 + TinyImageNet bad source 40%,low_pollution_acceptance,800.0000,822.0000,310.0000,5000.0000,True,True,800.0000,310.0000,True
+CIFAR-100 + TinyImageNet bad source 40%,high_pollution_acceptance,20000.0000,18150.0000,310.0000,5000.0000,True,True,20000.0000,310.0000,True
+CIFAR-100 + TinyImageNet bad source 40%,high_clean_delay,4000.0000,3710.0000,850.0000,5000.0000,True,True,4000.0000,850.0000,True
+CIFAR-100 + TinyImageNet bad source 40%,high_management,4000.0000,3710.0000,910.0000,5000.0000,True,True,4000.0000,910.0000,True
+CIFAR-100 + TinyImageNet bad source 40%,high_human_review,4000.0000,4110.0000,710.0000,25000.0000,True,True,4000.0000,710.0000,True
+CIFAR-100 + TinyImageNet random scatter,default,4000.0000,3810.0000,3810.0000,5000.0000,True,True,290.0000,100.0000,True
+CIFAR-100 + TinyImageNet random scatter,low_pollution_acceptance,800.0000,842.0000,842.0000,5000.0000,True,False,58.0000,100.0000,False
+CIFAR-100 + TinyImageNet random scatter,high_pollution_acceptance,20000.0000,18650.0000,18650.0000,5000.0000,False,True,1450.0000,100.0000,True
+CIFAR-100 + TinyImageNet random scatter,high_clean_delay,4000.0000,3810.0000,3810.0000,5000.0000,True,True,290.0000,100.0000,True
+CIFAR-100 + TinyImageNet random scatter,high_management,4000.0000,3810.0000,3810.0000,5000.0000,True,True,290.0000,100.0000,True
+CIFAR-100 + TinyImageNet random scatter,high_human_review,4000.0000,4210.0000,4210.0000,25000.0000,True,False,290.0000,500.0000,False
+CIFAR-100 + TinyImageNet bad source 20%,default,2000.0000,1920.0000,330.0000,5000.0000,True,True,2000.0000,330.0000,True
+CIFAR-100 + TinyImageNet bad source 20%,low_pollution_acceptance,400.0000,464.0000,330.0000,5000.0000,True,True,400.0000,330.0000,True
+CIFAR-100 + TinyImageNet bad source 20%,high_pollution_acceptance,10000.0000,9200.0000,330.0000,5000.0000,True,True,10000.0000,330.0000,True
+CIFAR-100 + TinyImageNet bad source 20%,high_clean_delay,2000.0000,1920.0000,1050.0000,5000.0000,True,True,2000.0000,1050.0000,True
+CIFAR-100 + TinyImageNet bad source 20%,high_management,2000.0000,1920.0000,930.0000,5000.0000,True,True,2000.0000,930.0000,True
+CIFAR-100 + TinyImageNet bad source 20%,high_human_review,2000.0000,2320.0000,730.0000,25000.0000,True,True,2000.0000,730.0000,True
+CIFAR-100 + TinyImageNet bad batch 80%,default,3200.0000,3050.0000,88.0000,5000.0000,True,True,3200.0000,88.0000,True
+CIFAR-100 + TinyImageNet bad batch 80%,low_pollution_acceptance,640.0000,690.0000,88.0000,5000.0000,True,True,640.0000,88.0000,True
+CIFAR-100 + TinyImageNet bad batch 80%,high_pollution_acceptance,16000.0000,14850.0000,88.0000,5000.0000,True,True,16000.0000,88.0000,True
+CIFAR-100 + TinyImageNet bad batch 80%,high_clean_delay,3200.0000,3050.0000,160.0000,5000.0000,True,True,3200.0000,160.0000,True
+CIFAR-100 + TinyImageNet bad batch 80%,high_management,3200.0000,3050.0000,248.0000,5000.0000,True,True,3200.0000,248.0000,True
+CIFAR-100 + TinyImageNet bad batch 80%,high_human_review,3200.0000,3450.0000,248.0000,25000.0000,True,True,3200.0000,248.0000,True
+CIFAR-100 + DTD bad source,default,6650.0000,6150.0000,350.0000,4995.0000,True,True,6650.0000,350.0000,True
+CIFAR-100 + DTD bad source,low_pollution_acceptance,1330.0000,1310.0000,350.0000,4995.0000,True,True,1330.0000,350.0000,True
+CIFAR-100 + DTD bad source,high_pollution_acceptance,33250.0000,30350.0000,350.0000,4995.0000,True,True,33250.0000,350.0000,True
+CIFAR-100 + DTD bad source,high_clean_delay,6650.0000,6150.0000,1250.0000,4995.0000,True,True,6650.0000,1250.0000,True
+CIFAR-100 + DTD bad source,high_management,6650.0000,6150.0000,950.0000,4995.0000,True,True,6650.0000,950.0000,True
+CIFAR-100 + DTD bad source,high_human_review,6650.0000,6550.0000,750.0000,24975.0000,True,True,6650.0000,750.0000,True
+CIFAR-100 + Places365 bad source,default,4000.0000,3880.0000,4000.0000,5000.0000,True,False,0.0000,0.0000,False
+CIFAR-100 + Places365 bad source,low_pollution_acceptance,800.0000,856.0000,800.0000,5000.0000,True,False,0.0000,0.0000,False
+CIFAR-100 + Places365 bad source,high_pollution_acceptance,20000.0000,19000.0000,20000.0000,5000.0000,False,False,0.0000,0.0000,False
+CIFAR-100 + Places365 bad source,high_clean_delay,4000.0000,3880.0000,4000.0000,5000.0000,True,False,0.0000,0.0000,False
+CIFAR-100 + Places365 bad source,high_management,4000.0000,3880.0000,4000.0000,5000.0000,True,False,0.0000,0.0000,False
+CIFAR-100 + Places365 bad source,high_human_review,4000.0000,4280.0000,4000.0000,25000.0000,True,False,0.0000,0.0000,False
+CIFAR-10 complete protocol summary,default,2900.0000,2485.5000,1986.0000,5000.0000,True,True,1082.5000,168.5000,True
+CIFAR-10 complete protocol summary,low_pollution_acceptance,580.0000,577.1000,532.0000,5000.0000,True,True,216.5000,168.5000,True
+CIFAR-10 complete protocol summary,high_pollution_acceptance,14500.0000,12027.5000,9256.0000,5000.0000,False,True,5412.5000,168.5000,True
+CIFAR-10 complete protocol summary,high_clean_delay,2900.0000,2485.5000,2130.0000,5000.0000,True,True,1082.5000,312.5000,True
+CIFAR-10 complete protocol summary,high_management,2900.0000,2485.5000,2276.0000,5000.0000,True,True,1082.5000,458.5000,True
+CIFAR-10 complete protocol summary,high_human_review,2900.0000,2885.5000,2306.0000,25000.0000,True,True,1082.5000,488.5000,True

@@ -1,0 +1,10 @@
+| score_column | method | target_action_accuracy | action_accuracy | mean_total_cost | mean_checked_images | mean_checked_polluted_images | mean_accepted_polluted_images | mean_blocked_polluted_images | mean_delayed_clean_images |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| kNN | AcceptAll | 0.0000 | 0.0000 | 2300.0000 | 0.0000 | 0.0000 | 230.0000 | 0.0000 | 0.0000 |
+| kNN | BinomialBurden | 0.3333 | 0.3333 | 1835.4167 | 10.0000 | 9.0667 | 180.0000 | 50.0000 | 54.1667 |
+| kNN | GlobalCleanTopB | 0.0000 | 0.0000 | 2048.6667 | 50.0000 | 30.1333 | 199.8667 | 30.1333 | 0.0000 |
+| kNN | HypergeomConcentration | 0.3333 | 0.3333 | 1845.3500 | 14.0000 | 10.1667 | 180.8667 | 49.1333 | 46.8333 |
+| kNN | MeanScoreThreshold | 0.3333 | 0.3333 | 1840.8167 | 9.6667 | 8.8667 | 180.6667 | 49.3333 | 51.5000 |
+| kNN | ProcessAlert | 1.0000 | 1.0000 | 1167.4167 | 36.6667 | 32.6333 | 100.0000 | 130.0000 | 240.8333 |
+| kNN | TailFraction | 0.3333 | 0.3333 | 1835.4167 | 10.0000 | 9.0667 | 180.0000 | 50.0000 | 54.1667 |
+| kNN | TopKTraceCount | 0.3333 | 0.3333 | 1841.1500 | 10.0000 | 8.8667 | 180.6667 | 49.3333 | 51.5000 |

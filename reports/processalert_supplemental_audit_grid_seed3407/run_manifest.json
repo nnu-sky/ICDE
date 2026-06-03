@@ -1,0 +1,57 @@
+{
+  "script": "experiments/run_processalert_supplemental_audits.py",
+  "report_dir": "<SOURCE_PROJECT_ROOT>/reports/processalert_supplemental_audit_grid_seed3407",
+  "score_table": "<SOURCE_PROJECT_ROOT>/reports/diagnostic_score_distributions_cifar10_seed3407/tables/sample_scores_wide.csv",
+  "reference_table": "<SOURCE_PROJECT_ROOT>/reports/processalert_cifar10_calibration_reference_seed3407/tables/train_reference_scores.csv",
+  "seed": 3407,
+  "id_key": "cifar10_clean",
+  "score_column": "kNN",
+  "ood_pools": [
+    "cifar100",
+    "tinyimagenet",
+    "mnist",
+    "svhn",
+    "dtd",
+    "places365"
+  ],
+  "size_modes": [
+    "equal",
+    "unequal"
+  ],
+  "protocols": [
+    "P0",
+    "P1_scatter_400",
+    "P2_source_20pct",
+    "P3_batch_40pct",
+    "P4_persistent_5pct",
+    "P4_persistent_10pct",
+    "P4_persistent_20pct",
+    "P4_persistent_40pct"
+  ],
+  "ablation_methods": [
+    "BinomialOnlyAudit",
+    "HypergeomOnlyAudit",
+    "DualAudit",
+    "ProcessAlert"
+  ],
+  "sample_budgets": [
+    50,
+    100,
+    200
+  ],
+  "audit_budgets": [
+    10,
+    20,
+    50
+  ],
+  "costs": {
+    "c_img": 1.0,
+    "c_batch": 20.0,
+    "c_source": 50.0,
+    "c_clean": 0.1,
+    "c_bad": 10.0
+  },
+  "tau": 0.05,
+  "alpha": 0.01,
+  "elapsed_seconds": 26.381871700286865
+}

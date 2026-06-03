@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "downstream_closure_reports_built",
+  "seed": 3407,
+  "generated_files": [
+    "reports/processalert_downstream_closure_seed3407/first_report.md",
+    "reports/processalert_downstream_closure_seed3407/fixed_update_budget_note.md",
+    "reports/processalert_downstream_closure_seed3407/cost_sensitivity_report.md",
+    "reports/processalert_downstream_closure_seed3407/scenario_matrix_report.md",
+    "reports/processalert_downstream_closure_seed3407/controlled_downstream_result_review.md",
+    "reports/processalert_downstream_closure_seed3407/tables/downstream_scenario_matrix.csv",
+    "reports/processalert_downstream_closure_seed3407/tables/cost_sensitivity_components.csv",
+    "reports/processalert_downstream_closure_seed3407/tables/cost_sensitivity_comparison.csv"
+  ],
+  "source_reports": [
+    "reports/processalert_temporal_focused_formal_cifar100_tiny_sourcefixed_seed3407",
+    "reports/processalert_temporal_strict_v3_100epbase_cifar100_tinyimagenet_scatter400_sourcelabel_steps1000_lr00005_seed3407",
+    "reports/processalert_temporal_strict_v3_100epbase_cifar100_tinyimagenet_source20_cell200_sourcelabel_steps1000_lr00005_seed3407",
+    "reports/processalert_temporal_strict_v3_100epbase_cifar100_tinyimagenet_batchmulti80_cell200_celllabel_steps1000_lr00005_seed3407",
+    "reports/processalert_temporal_strict_v3_100epbase_cifar100_dtd_source40_source3_cell333_sourcelabel_steps1000_lr00005_seed3407",
+    "reports/processalert_temporal_strict_v3_cifar100_places365_source40_steps500_lr00005_seed3407"
+  ],
+  "cifar10_summary_source": "reports/processalert_downstream_precheck_cifar10_seed3407",
+  "clean_calibration_source": "reports/processalert_temporal_calibration_cifar100_v3_100epbase_clean_steps1000_lr00005_rr1_seed3407",
+  "no_training_launched": true,
+  "paper_latex_edited": false
+}

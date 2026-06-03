@@ -1,0 +1,278 @@
+{
+  "script": "experiments/run_imagenet100_processalert.py",
+  "seed": 3407,
+  "lake_seed": 0,
+  "protocol_family": "processalert_v1",
+  "epochs": 20,
+  "smoke": false,
+  "imagenet100_root": "<DATA_ROOT>/imagenet100/CLS-LOC/Data",
+  "split_path": "<SOURCE_PROJECT_ROOT>/experiments/splits/imagenet100_seed3407_train_cal5000.json",
+  "run_root": "<RUN_ROOT>/imagenet100_processalert",
+  "report_dir": "reports/imagenet100_processalert_unified_supplement_seed3407",
+  "records_dir": "<RUN_ROOT>/imagenet100_processalert/records",
+  "checkpoint_path": "<RUN_ROOT>/imagenet100_processalert/checkpoints/resnet50_partial_imagenet100_seed3407_20ep.pt",
+  "cuda_visible_devices": "",
+  "device": "cuda:0",
+  "amp": true,
+  "knn_k": 1000,
+  "knn_score": "kth_neighbor_squared_l2_on_l2_normalized_features",
+  "knn_device": "cuda",
+  "knn_batch_size": 512,
+  "tau": 0.05,
+  "alpha": 0.01,
+  "sample_budget": 50,
+  "audit_budget": 10,
+  "costs": {
+    "c_img": 1.0,
+    "c_batch": 20.0,
+    "c_source": 50.0,
+    "c_clean": 0.1,
+    "c_bad": 10.0
+  },
+  "frozen": [
+    "conv1",
+    "bn1",
+    "layer1",
+    "layer2"
+  ],
+  "trainable": [
+    "layer3",
+    "layer4",
+    "fc"
+  ],
+  "model_meta": {
+    "seed": 3407,
+    "epochs": 20,
+    "architecture": "torchvision_resnet50_imagenet1k_v1_partial_finetune",
+    "frozen": [
+      "conv1",
+      "bn1",
+      "layer1",
+      "layer2"
+    ],
+    "trainable": [
+      "layer3",
+      "layer4",
+      "fc"
+    ],
+    "metrics": {
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6882835206532673,
+          "train_acc": 0.840437508731274,
+          "val_acc": 0.888,
+          "lr": 0.009938441702975689,
+          "elapsed_seconds": 64.72413539886475
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4253815293732331,
+          "train_acc": 0.8839089810911421,
+          "val_acc": 0.8954,
+          "lr": 0.009755282581475769,
+          "elapsed_seconds": 128.00367617607117
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4032819623377062,
+          "train_acc": 0.8878288095062002,
+          "val_acc": 0.8962,
+          "lr": 0.00945503262094184,
+          "elapsed_seconds": 190.65702390670776
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3783848617414432,
+          "train_acc": 0.8943043331771976,
+          "val_acc": 0.8938,
+          "lr": 0.009045084971874739,
+          "elapsed_seconds": 252.84963846206665
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.35792583158069713,
+          "train_acc": 0.9015934061418863,
+          "val_acc": 0.8954,
+          "lr": 0.008535533905932738,
+          "elapsed_seconds": 316.34161257743835
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.33848759839992615,
+          "train_acc": 0.9060802537616383,
+          "val_acc": 0.9004,
+          "lr": 0.007938926261462366,
+          "elapsed_seconds": 379.6985168457031
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.3263158794793993,
+          "train_acc": 0.9105177953635908,
+          "val_acc": 0.8984,
+          "lr": 0.007269952498697735,
+          "elapsed_seconds": 443.2598235607147
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.30452305144594255,
+          "train_acc": 0.9166399592403586,
+          "val_acc": 0.9008,
+          "lr": 0.006545084971874738,
+          "elapsed_seconds": 506.222806930542
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.2924224406727899,
+          "train_acc": 0.9192613958533639,
+          "val_acc": 0.905,
+          "lr": 0.005782172325201155,
+          "elapsed_seconds": 569.0871167182922
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.2763096935992157,
+          "train_acc": 0.9244056570437755,
+          "val_acc": 0.9016,
+          "lr": 0.005,
+          "elapsed_seconds": 632.7571485042572
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.25818301919408093,
+          "train_acc": 0.9287199336012294,
+          "val_acc": 0.9056,
+          "lr": 0.004217827674798847,
+          "elapsed_seconds": 694.7507717609406
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.24656196632882432,
+          "train_acc": 0.9332478695691476,
+          "val_acc": 0.9092,
+          "lr": 0.0034549150281252636,
+          "elapsed_seconds": 757.3886477947235
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.23412256668268744,
+          "train_acc": 0.9368143381899761,
+          "val_acc": 0.9094,
+          "lr": 0.0027300475013022664,
+          "elapsed_seconds": 819.5807211399078
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.2220034974074728,
+          "train_acc": 0.9393453804370157,
+          "val_acc": 0.9124,
+          "lr": 0.0020610737385376348,
+          "elapsed_seconds": 882.2748229503632
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.21385080407032064,
+          "train_acc": 0.9419175110322214,
+          "val_acc": 0.911,
+          "lr": 0.0014644660940672626,
+          "elapsed_seconds": 945.376115322113
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.20544905789285087,
+          "train_acc": 0.9446293420111924,
+          "val_acc": 0.9098,
+          "lr": 0.0009549150281252633,
+          "elapsed_seconds": 1008.3544843196869
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.1996349221475613,
+          "train_acc": 0.9462071345807755,
+          "val_acc": 0.913,
+          "lr": 0.0005449673790581611,
+          "elapsed_seconds": 1071.1186645030975
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.19655509018380965,
+          "train_acc": 0.9475219617220948,
+          "val_acc": 0.912,
+          "lr": 0.00024471741852423234,
+          "elapsed_seconds": 1133.8092448711395
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.19391337693605035,
+          "train_acc": 0.9482368989801871,
+          "val_acc": 0.9108,
+          "lr": 6.15582970243117e-05,
+          "elapsed_seconds": 1196.4637553691864
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.19403083424277953,
+          "train_acc": 0.9475959207487941,
+          "val_acc": 0.912,
+          "lr": 0.0,
+          "elapsed_seconds": 1259.4405162334442
+        }
+      ],
+      "final": {
+        "epoch": 20,
+        "train_loss": 0.19403083424277953,
+        "train_acc": 0.9475959207487941,
+        "val_acc": 0.912,
+        "lr": 0.0,
+        "elapsed_seconds": 1259.4405162334442
+      },
+      "train_size": 121689,
+      "val_size": 5000
+    }
+  },
+  "classifier_val_acc": 0.912,
+  "ood_pools": [
+    {
+      "ood_key": "ssb_hard",
+      "ood_pool": "SSB-hard",
+      "ood_type": "near",
+      "root": "<DATA_ROOT>/patt_shared/data/NINCO/NINCO_popular_datasets_subsamples/SSB_hard",
+      "num_samples": 208,
+      "protocol_note": "OpenOOD ImageNet-family near-OOD pool; local copy is a subsample."
+    },
+    {
+      "ood_key": "ninco",
+      "ood_pool": "NINCO",
+      "ood_type": "near",
+      "root": "<DATA_ROOT>/patt_shared/data/NINCO/NINCO_OOD_classes",
+      "num_samples": 5878,
+      "protocol_note": "OpenOOD ImageNet-family near-OOD pool; local NINCO OOD class directories."
+    },
+    {
+      "ood_key": "inat",
+      "ood_pool": "iNaturalist",
+      "ood_type": "far",
+      "root": "<DATA_ROOT>/imagenet_ood_mos/iNaturalist/images",
+      "num_samples": 10000,
+      "protocol_note": "OpenOOD ImageNet-family far-OOD pool from local MOS-style iNaturalist."
+    },
+    {
+      "ood_key": "textures",
+      "ood_pool": "Textures/DTD",
+      "ood_type": "far",
+      "root": "<DATA_ROOT>/patt_shared/data/dtd/images",
+      "num_samples": 5640,
+      "protocol_note": "OpenOOD ImageNet-family far-OOD pool; local DTD images."
+    },
+    {
+      "ood_key": "openimage_o",
+      "ood_pool": "OpenImage-O",
+      "ood_type": "far",
+      "root": "<DATA_ROOT>/patt_shared/data/NINCO/NINCO_popular_datasets_subsamples/OpenImage_O",
+      "num_samples": 368,
+      "protocol_note": "OpenOOD ImageNet-family far-OOD pool; local copy is a small subsample."
+    }
+  ],
+  "blockers": [],
+  "elapsed_seconds": 177.0626826286316
+}

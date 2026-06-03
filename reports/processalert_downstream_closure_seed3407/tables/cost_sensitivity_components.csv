@@ -1,0 +1,169 @@
+scenario,cost_regime,strategy,decision_action,checked_images,quarantined_batches,strict_sources,delayed_clean_images,accepted_polluted_images,blocked_polluted_images,cost_image_review,cost_batch_management,cost_source_management,cost_clean_delay,cost_pollution_acceptance,total_cost
+CIFAR-100 + TinyImageNet bad source 40%,default,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet bad source 40%,default,GlobalTopB,sample_cleaning,100,0,0,0,361,39,100.0000,0.0000,0.0000,0.0000,3610.0000,3710.0000
+CIFAR-100 + TinyImageNet bad source 40%,default,ProcessAlert,source_strict,100,5,1,600,0,400,100.0000,100.0000,50.0000,60.0000,0.0000,310.0000
+CIFAR-100 + TinyImageNet bad source 40%,default,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 40%,low_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,800.0000,800.0000
+CIFAR-100 + TinyImageNet bad source 40%,low_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,361,39,100.0000,0.0000,0.0000,0.0000,722.0000,822.0000
+CIFAR-100 + TinyImageNet bad source 40%,low_pollution_acceptance,ProcessAlert,source_strict,100,5,1,600,0,400,100.0000,100.0000,50.0000,60.0000,0.0000,310.0000
+CIFAR-100 + TinyImageNet bad source 40%,low_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,20000.0000,20000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,361,39,100.0000,0.0000,0.0000,0.0000,18050.0000,18150.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_pollution_acceptance,ProcessAlert,source_strict,100,5,1,600,0,400,100.0000,100.0000,50.0000,60.0000,0.0000,310.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_clean_delay,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_clean_delay,GlobalTopB,sample_cleaning,100,0,0,0,361,39,100.0000,0.0000,0.0000,0.0000,3610.0000,3710.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_clean_delay,ProcessAlert,source_strict,100,5,1,600,0,400,100.0000,100.0000,50.0000,600.0000,0.0000,850.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_clean_delay,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_management,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_management,GlobalTopB,sample_cleaning,100,0,0,0,361,39,100.0000,0.0000,0.0000,0.0000,3610.0000,3710.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_management,ProcessAlert,source_strict,100,5,1,600,0,400,100.0000,500.0000,250.0000,60.0000,0.0000,910.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_management,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_human_review,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_human_review,GlobalTopB,sample_cleaning,100,0,0,0,361,39,500.0000,0.0000,0.0000,0.0000,3610.0000,4110.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_human_review,ProcessAlert,source_strict,100,5,1,600,0,400,500.0000,100.0000,50.0000,60.0000,0.0000,710.0000
+CIFAR-100 + TinyImageNet bad source 40%,high_human_review,FullReview,FullReview,5000,0,0,0,0,400,25000.0000,0.0000,0.0000,0.0000,0.0000,25000.0000
+CIFAR-100 + TinyImageNet random scatter,default,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet random scatter,default,GlobalTopB,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,3710.0000,3810.0000
+CIFAR-100 + TinyImageNet random scatter,default,ProcessAlert,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,3710.0000,3810.0000
+CIFAR-100 + TinyImageNet random scatter,default,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet random scatter,low_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,800.0000,800.0000
+CIFAR-100 + TinyImageNet random scatter,low_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,742.0000,842.0000
+CIFAR-100 + TinyImageNet random scatter,low_pollution_acceptance,ProcessAlert,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,742.0000,842.0000
+CIFAR-100 + TinyImageNet random scatter,low_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet random scatter,high_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,20000.0000,20000.0000
+CIFAR-100 + TinyImageNet random scatter,high_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,18550.0000,18650.0000
+CIFAR-100 + TinyImageNet random scatter,high_pollution_acceptance,ProcessAlert,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,18550.0000,18650.0000
+CIFAR-100 + TinyImageNet random scatter,high_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet random scatter,high_clean_delay,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet random scatter,high_clean_delay,GlobalTopB,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,3710.0000,3810.0000
+CIFAR-100 + TinyImageNet random scatter,high_clean_delay,ProcessAlert,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,3710.0000,3810.0000
+CIFAR-100 + TinyImageNet random scatter,high_clean_delay,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet random scatter,high_management,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet random scatter,high_management,GlobalTopB,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,3710.0000,3810.0000
+CIFAR-100 + TinyImageNet random scatter,high_management,ProcessAlert,sample_cleaning,100,0,0,0,371,29,100.0000,0.0000,0.0000,0.0000,3710.0000,3810.0000
+CIFAR-100 + TinyImageNet random scatter,high_management,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet random scatter,high_human_review,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + TinyImageNet random scatter,high_human_review,GlobalTopB,sample_cleaning,100,0,0,0,371,29,500.0000,0.0000,0.0000,0.0000,3710.0000,4210.0000
+CIFAR-100 + TinyImageNet random scatter,high_human_review,ProcessAlert,sample_cleaning,100,0,0,0,371,29,500.0000,0.0000,0.0000,0.0000,3710.0000,4210.0000
+CIFAR-100 + TinyImageNet random scatter,high_human_review,FullReview,FullReview,5000,0,0,0,0,400,25000.0000,0.0000,0.0000,0.0000,0.0000,25000.0000
+CIFAR-100 + TinyImageNet bad source 20%,default,AcceptAll,AcceptAll,0,0,0,0,200,0,0.0000,0.0000,0.0000,0.0000,2000.0000,2000.0000
+CIFAR-100 + TinyImageNet bad source 20%,default,GlobalTopB,sample_cleaning,100,0,0,0,182,18,100.0000,0.0000,0.0000,0.0000,1820.0000,1920.0000
+CIFAR-100 + TinyImageNet bad source 20%,default,ProcessAlert,source_strict,100,5,1,800,0,200,100.0000,100.0000,50.0000,80.0000,0.0000,330.0000
+CIFAR-100 + TinyImageNet bad source 20%,default,FullReview,FullReview,5000,0,0,0,0,200,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 20%,low_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,200,0,0.0000,0.0000,0.0000,0.0000,400.0000,400.0000
+CIFAR-100 + TinyImageNet bad source 20%,low_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,182,18,100.0000,0.0000,0.0000,0.0000,364.0000,464.0000
+CIFAR-100 + TinyImageNet bad source 20%,low_pollution_acceptance,ProcessAlert,source_strict,100,5,1,800,0,200,100.0000,100.0000,50.0000,80.0000,0.0000,330.0000
+CIFAR-100 + TinyImageNet bad source 20%,low_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,200,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,200,0,0.0000,0.0000,0.0000,0.0000,10000.0000,10000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,182,18,100.0000,0.0000,0.0000,0.0000,9100.0000,9200.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_pollution_acceptance,ProcessAlert,source_strict,100,5,1,800,0,200,100.0000,100.0000,50.0000,80.0000,0.0000,330.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,200,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_clean_delay,AcceptAll,AcceptAll,0,0,0,0,200,0,0.0000,0.0000,0.0000,0.0000,2000.0000,2000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_clean_delay,GlobalTopB,sample_cleaning,100,0,0,0,182,18,100.0000,0.0000,0.0000,0.0000,1820.0000,1920.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_clean_delay,ProcessAlert,source_strict,100,5,1,800,0,200,100.0000,100.0000,50.0000,800.0000,0.0000,1050.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_clean_delay,FullReview,FullReview,5000,0,0,0,0,200,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_management,AcceptAll,AcceptAll,0,0,0,0,200,0,0.0000,0.0000,0.0000,0.0000,2000.0000,2000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_management,GlobalTopB,sample_cleaning,100,0,0,0,182,18,100.0000,0.0000,0.0000,0.0000,1820.0000,1920.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_management,ProcessAlert,source_strict,100,5,1,800,0,200,100.0000,500.0000,250.0000,80.0000,0.0000,930.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_management,FullReview,FullReview,5000,0,0,0,0,200,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_human_review,AcceptAll,AcceptAll,0,0,0,0,200,0,0.0000,0.0000,0.0000,0.0000,2000.0000,2000.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_human_review,GlobalTopB,sample_cleaning,100,0,0,0,182,18,500.0000,0.0000,0.0000,0.0000,1820.0000,2320.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_human_review,ProcessAlert,source_strict,100,5,1,800,0,200,500.0000,100.0000,50.0000,80.0000,0.0000,730.0000
+CIFAR-100 + TinyImageNet bad source 20%,high_human_review,FullReview,FullReview,5000,0,0,0,0,200,25000.0000,0.0000,0.0000,0.0000,0.0000,25000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,default,AcceptAll,AcceptAll,0,0,0,0,320,0,0.0000,0.0000,0.0000,0.0000,3200.0000,3200.0000
+CIFAR-100 + TinyImageNet bad batch 80%,default,GlobalTopB,sample_cleaning,100,0,0,0,295,25,100.0000,0.0000,0.0000,0.0000,2950.0000,3050.0000
+CIFAR-100 + TinyImageNet bad batch 80%,default,ProcessAlert,batch_quarantine,40,2,0,80,0,320,40.0000,40.0000,0.0000,8.0000,0.0000,88.0000
+CIFAR-100 + TinyImageNet bad batch 80%,default,FullReview,FullReview,5000,0,0,0,0,320,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,low_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,320,0,0.0000,0.0000,0.0000,0.0000,640.0000,640.0000
+CIFAR-100 + TinyImageNet bad batch 80%,low_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,295,25,100.0000,0.0000,0.0000,0.0000,590.0000,690.0000
+CIFAR-100 + TinyImageNet bad batch 80%,low_pollution_acceptance,ProcessAlert,batch_quarantine,40,2,0,80,0,320,40.0000,40.0000,0.0000,8.0000,0.0000,88.0000
+CIFAR-100 + TinyImageNet bad batch 80%,low_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,320,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,320,0,0.0000,0.0000,0.0000,0.0000,16000.0000,16000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,295,25,100.0000,0.0000,0.0000,0.0000,14750.0000,14850.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_pollution_acceptance,ProcessAlert,batch_quarantine,40,2,0,80,0,320,40.0000,40.0000,0.0000,8.0000,0.0000,88.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,320,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_clean_delay,AcceptAll,AcceptAll,0,0,0,0,320,0,0.0000,0.0000,0.0000,0.0000,3200.0000,3200.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_clean_delay,GlobalTopB,sample_cleaning,100,0,0,0,295,25,100.0000,0.0000,0.0000,0.0000,2950.0000,3050.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_clean_delay,ProcessAlert,batch_quarantine,40,2,0,80,0,320,40.0000,40.0000,0.0000,80.0000,0.0000,160.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_clean_delay,FullReview,FullReview,5000,0,0,0,0,320,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_management,AcceptAll,AcceptAll,0,0,0,0,320,0,0.0000,0.0000,0.0000,0.0000,3200.0000,3200.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_management,GlobalTopB,sample_cleaning,100,0,0,0,295,25,100.0000,0.0000,0.0000,0.0000,2950.0000,3050.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_management,ProcessAlert,batch_quarantine,40,2,0,80,0,320,40.0000,200.0000,0.0000,8.0000,0.0000,248.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_management,FullReview,FullReview,5000,0,0,0,0,320,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_human_review,AcceptAll,AcceptAll,0,0,0,0,320,0,0.0000,0.0000,0.0000,0.0000,3200.0000,3200.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_human_review,GlobalTopB,sample_cleaning,100,0,0,0,295,25,500.0000,0.0000,0.0000,0.0000,2950.0000,3450.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_human_review,ProcessAlert,batch_quarantine,40,2,0,80,0,320,200.0000,40.0000,0.0000,8.0000,0.0000,248.0000
+CIFAR-100 + TinyImageNet bad batch 80%,high_human_review,FullReview,FullReview,5000,0,0,0,0,320,25000.0000,0.0000,0.0000,0.0000,0.0000,25000.0000
+CIFAR-100 + DTD bad source,default,AcceptAll,AcceptAll,0,0,0,0,665,0,0.0000,0.0000,0.0000,0.0000,6650.0000,6650.0000
+CIFAR-100 + DTD bad source,default,GlobalTopB,sample_cleaning,100,0,0,0,605,60,100.0000,0.0000,0.0000,0.0000,6050.0000,6150.0000
+CIFAR-100 + DTD bad source,default,ProcessAlert,source_strict,100,5,1,1000,0,665,100.0000,100.0000,50.0000,100.0000,0.0000,350.0000
+CIFAR-100 + DTD bad source,default,FullReview,FullReview,4995,0,0,0,0,665,4995.0000,0.0000,0.0000,0.0000,0.0000,4995.0000
+CIFAR-100 + DTD bad source,low_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,665,0,0.0000,0.0000,0.0000,0.0000,1330.0000,1330.0000
+CIFAR-100 + DTD bad source,low_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,605,60,100.0000,0.0000,0.0000,0.0000,1210.0000,1310.0000
+CIFAR-100 + DTD bad source,low_pollution_acceptance,ProcessAlert,source_strict,100,5,1,1000,0,665,100.0000,100.0000,50.0000,100.0000,0.0000,350.0000
+CIFAR-100 + DTD bad source,low_pollution_acceptance,FullReview,FullReview,4995,0,0,0,0,665,4995.0000,0.0000,0.0000,0.0000,0.0000,4995.0000
+CIFAR-100 + DTD bad source,high_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,665,0,0.0000,0.0000,0.0000,0.0000,33250.0000,33250.0000
+CIFAR-100 + DTD bad source,high_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,605,60,100.0000,0.0000,0.0000,0.0000,30250.0000,30350.0000
+CIFAR-100 + DTD bad source,high_pollution_acceptance,ProcessAlert,source_strict,100,5,1,1000,0,665,100.0000,100.0000,50.0000,100.0000,0.0000,350.0000
+CIFAR-100 + DTD bad source,high_pollution_acceptance,FullReview,FullReview,4995,0,0,0,0,665,4995.0000,0.0000,0.0000,0.0000,0.0000,4995.0000
+CIFAR-100 + DTD bad source,high_clean_delay,AcceptAll,AcceptAll,0,0,0,0,665,0,0.0000,0.0000,0.0000,0.0000,6650.0000,6650.0000
+CIFAR-100 + DTD bad source,high_clean_delay,GlobalTopB,sample_cleaning,100,0,0,0,605,60,100.0000,0.0000,0.0000,0.0000,6050.0000,6150.0000
+CIFAR-100 + DTD bad source,high_clean_delay,ProcessAlert,source_strict,100,5,1,1000,0,665,100.0000,100.0000,50.0000,1000.0000,0.0000,1250.0000
+CIFAR-100 + DTD bad source,high_clean_delay,FullReview,FullReview,4995,0,0,0,0,665,4995.0000,0.0000,0.0000,0.0000,0.0000,4995.0000
+CIFAR-100 + DTD bad source,high_management,AcceptAll,AcceptAll,0,0,0,0,665,0,0.0000,0.0000,0.0000,0.0000,6650.0000,6650.0000
+CIFAR-100 + DTD bad source,high_management,GlobalTopB,sample_cleaning,100,0,0,0,605,60,100.0000,0.0000,0.0000,0.0000,6050.0000,6150.0000
+CIFAR-100 + DTD bad source,high_management,ProcessAlert,source_strict,100,5,1,1000,0,665,100.0000,500.0000,250.0000,100.0000,0.0000,950.0000
+CIFAR-100 + DTD bad source,high_management,FullReview,FullReview,4995,0,0,0,0,665,4995.0000,0.0000,0.0000,0.0000,0.0000,4995.0000
+CIFAR-100 + DTD bad source,high_human_review,AcceptAll,AcceptAll,0,0,0,0,665,0,0.0000,0.0000,0.0000,0.0000,6650.0000,6650.0000
+CIFAR-100 + DTD bad source,high_human_review,GlobalTopB,sample_cleaning,100,0,0,0,605,60,500.0000,0.0000,0.0000,0.0000,6050.0000,6550.0000
+CIFAR-100 + DTD bad source,high_human_review,ProcessAlert,source_strict,100,5,1,1000,0,665,500.0000,100.0000,50.0000,100.0000,0.0000,750.0000
+CIFAR-100 + DTD bad source,high_human_review,FullReview,FullReview,4995,0,0,0,0,665,24975.0000,0.0000,0.0000,0.0000,0.0000,24975.0000
+CIFAR-100 + Places365 bad source,default,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,default,GlobalTopB,sample_cleaning,100,0,0,0,378,22,100.0000,0.0000,0.0000,0.0000,3780.0000,3880.0000
+CIFAR-100 + Places365 bad source,default,ProcessAlert,accept,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,default,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + Places365 bad source,low_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,800.0000,800.0000
+CIFAR-100 + Places365 bad source,low_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,378,22,100.0000,0.0000,0.0000,0.0000,756.0000,856.0000
+CIFAR-100 + Places365 bad source,low_pollution_acceptance,ProcessAlert,accept,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,800.0000,800.0000
+CIFAR-100 + Places365 bad source,low_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + Places365 bad source,high_pollution_acceptance,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,20000.0000,20000.0000
+CIFAR-100 + Places365 bad source,high_pollution_acceptance,GlobalTopB,sample_cleaning,100,0,0,0,378,22,100.0000,0.0000,0.0000,0.0000,18900.0000,19000.0000
+CIFAR-100 + Places365 bad source,high_pollution_acceptance,ProcessAlert,accept,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,20000.0000,20000.0000
+CIFAR-100 + Places365 bad source,high_pollution_acceptance,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + Places365 bad source,high_clean_delay,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,high_clean_delay,GlobalTopB,sample_cleaning,100,0,0,0,378,22,100.0000,0.0000,0.0000,0.0000,3780.0000,3880.0000
+CIFAR-100 + Places365 bad source,high_clean_delay,ProcessAlert,accept,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,high_clean_delay,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + Places365 bad source,high_management,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,high_management,GlobalTopB,sample_cleaning,100,0,0,0,378,22,100.0000,0.0000,0.0000,0.0000,3780.0000,3880.0000
+CIFAR-100 + Places365 bad source,high_management,ProcessAlert,accept,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,high_management,FullReview,FullReview,5000,0,0,0,0,400,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-100 + Places365 bad source,high_human_review,AcceptAll,AcceptAll,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,high_human_review,GlobalTopB,sample_cleaning,100,0,0,0,378,22,500.0000,0.0000,0.0000,0.0000,3780.0000,4280.0000
+CIFAR-100 + Places365 bad source,high_human_review,ProcessAlert,accept,0,0,0,0,400,0,0.0000,0.0000,0.0000,0.0000,4000.0000,4000.0000
+CIFAR-100 + Places365 bad source,high_human_review,FullReview,FullReview,5000,0,0,0,0,400,25000.0000,0.0000,0.0000,0.0000,0.0000,25000.0000
+CIFAR-10 complete protocol summary,default,AcceptAll,mean_over_cifar10_protocols,0.00,0.00,0.00,0.00,290.00,0.00,0.0000,0.0000,0.0000,0.0000,2900.0000,2900.0000
+CIFAR-10 complete protocol summary,default,GlobalTopB,mean_over_cifar10_protocols,100.00,0.00,0.00,0.00,238.55,51.45,100.0000,0.0000,0.0000,0.0000,2385.5000,2485.5000
+CIFAR-10 complete protocol summary,default,ProcessAlert,mean_over_cifar10_protocols,80.00,2.50,0.45,160.00,181.75,108.25,80.0000,50.0000,22.5000,16.0000,1817.5000,1986.0000
+CIFAR-10 complete protocol summary,default,FullReview,mean_over_cifar10_protocols,5000.00,0.00,0.00,0.00,0.00,290.00,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-10 complete protocol summary,low_pollution_acceptance,AcceptAll,mean_over_cifar10_protocols,0.00,0.00,0.00,0.00,290.00,0.00,0.0000,0.0000,0.0000,0.0000,580.0000,580.0000
+CIFAR-10 complete protocol summary,low_pollution_acceptance,GlobalTopB,mean_over_cifar10_protocols,100.00,0.00,0.00,0.00,238.55,51.45,100.0000,0.0000,0.0000,0.0000,477.1000,577.1000
+CIFAR-10 complete protocol summary,low_pollution_acceptance,ProcessAlert,mean_over_cifar10_protocols,80.00,2.50,0.45,160.00,181.75,108.25,80.0000,50.0000,22.5000,16.0000,363.5000,532.0000
+CIFAR-10 complete protocol summary,low_pollution_acceptance,FullReview,mean_over_cifar10_protocols,5000.00,0.00,0.00,0.00,0.00,290.00,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-10 complete protocol summary,high_pollution_acceptance,AcceptAll,mean_over_cifar10_protocols,0.00,0.00,0.00,0.00,290.00,0.00,0.0000,0.0000,0.0000,0.0000,14500.0000,14500.0000
+CIFAR-10 complete protocol summary,high_pollution_acceptance,GlobalTopB,mean_over_cifar10_protocols,100.00,0.00,0.00,0.00,238.55,51.45,100.0000,0.0000,0.0000,0.0000,11927.5000,12027.5000
+CIFAR-10 complete protocol summary,high_pollution_acceptance,ProcessAlert,mean_over_cifar10_protocols,80.00,2.50,0.45,160.00,181.75,108.25,80.0000,50.0000,22.5000,16.0000,9087.5000,9256.0000
+CIFAR-10 complete protocol summary,high_pollution_acceptance,FullReview,mean_over_cifar10_protocols,5000.00,0.00,0.00,0.00,0.00,290.00,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-10 complete protocol summary,high_clean_delay,AcceptAll,mean_over_cifar10_protocols,0.00,0.00,0.00,0.00,290.00,0.00,0.0000,0.0000,0.0000,0.0000,2900.0000,2900.0000
+CIFAR-10 complete protocol summary,high_clean_delay,GlobalTopB,mean_over_cifar10_protocols,100.00,0.00,0.00,0.00,238.55,51.45,100.0000,0.0000,0.0000,0.0000,2385.5000,2485.5000
+CIFAR-10 complete protocol summary,high_clean_delay,ProcessAlert,mean_over_cifar10_protocols,80.00,2.50,0.45,160.00,181.75,108.25,80.0000,50.0000,22.5000,160.0000,1817.5000,2130.0000
+CIFAR-10 complete protocol summary,high_clean_delay,FullReview,mean_over_cifar10_protocols,5000.00,0.00,0.00,0.00,0.00,290.00,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-10 complete protocol summary,high_management,AcceptAll,mean_over_cifar10_protocols,0.00,0.00,0.00,0.00,290.00,0.00,0.0000,0.0000,0.0000,0.0000,2900.0000,2900.0000
+CIFAR-10 complete protocol summary,high_management,GlobalTopB,mean_over_cifar10_protocols,100.00,0.00,0.00,0.00,238.55,51.45,100.0000,0.0000,0.0000,0.0000,2385.5000,2485.5000
+CIFAR-10 complete protocol summary,high_management,ProcessAlert,mean_over_cifar10_protocols,80.00,2.50,0.45,160.00,181.75,108.25,80.0000,250.0000,112.5000,16.0000,1817.5000,2276.0000
+CIFAR-10 complete protocol summary,high_management,FullReview,mean_over_cifar10_protocols,5000.00,0.00,0.00,0.00,0.00,290.00,5000.0000,0.0000,0.0000,0.0000,0.0000,5000.0000
+CIFAR-10 complete protocol summary,high_human_review,AcceptAll,mean_over_cifar10_protocols,0.00,0.00,0.00,0.00,290.00,0.00,0.0000,0.0000,0.0000,0.0000,2900.0000,2900.0000
+CIFAR-10 complete protocol summary,high_human_review,GlobalTopB,mean_over_cifar10_protocols,100.00,0.00,0.00,0.00,238.55,51.45,500.0000,0.0000,0.0000,0.0000,2385.5000,2885.5000
+CIFAR-10 complete protocol summary,high_human_review,ProcessAlert,mean_over_cifar10_protocols,80.00,2.50,0.45,160.00,181.75,108.25,400.0000,50.0000,22.5000,16.0000,1817.5000,2306.0000
+CIFAR-10 complete protocol summary,high_human_review,FullReview,mean_over_cifar10_protocols,5000.00,0.00,0.00,0.00,0.00,290.00,25000.0000,0.0000,0.0000,0.0000,0.0000,25000.0000

@@ -1,0 +1,4 @@
+scorer,tau,tail_threshold,reference,reference_samples
+MSP,0.05,0.3040422201156616,held_out_train_calibration,5000
+Energy,0.05,-9.555848121643066,held_out_train_calibration,5000
+kNN,0.05,0.6292630434036255,held_out_train_calibration,5000

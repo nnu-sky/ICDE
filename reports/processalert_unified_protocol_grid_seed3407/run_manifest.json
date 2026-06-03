@@ -1,0 +1,48 @@
+{
+  "script": "experiments/run_processalert_unified_protocol_grid.py",
+  "report_dir": "<SOURCE_PROJECT_ROOT>/reports/processalert_unified_protocol_grid_seed3407",
+  "seed": 3407,
+  "tau": 0.05,
+  "alpha": 0.01,
+  "protocols": [
+    "P0",
+    "P1_scatter_80",
+    "P1_scatter_200",
+    "P1_scatter_400",
+    "P2_source_10pct",
+    "P2_source_20pct",
+    "P2_source_40pct",
+    "P3_batch_20pct",
+    "P3_batch_40pct",
+    "P3_batch_80pct",
+    "P4_persistent_5pct",
+    "P4_persistent_10pct",
+    "P4_persistent_20pct"
+  ],
+  "p4_curve_protocols": [
+    "P0",
+    "P1_scatter_80",
+    "P1_scatter_200",
+    "P1_scatter_400",
+    "P2_source_10pct",
+    "P2_source_20pct",
+    "P2_source_40pct",
+    "P3_batch_20pct",
+    "P3_batch_40pct",
+    "P3_batch_80pct",
+    "P4_persistent_5pct",
+    "P4_persistent_10pct",
+    "P4_persistent_20pct",
+    "P4_persistent_40pct"
+  ],
+  "score_columns": [
+    "kNN",
+    "Energy",
+    "MSP"
+  ],
+  "imagenet100_action_tables": [
+    "reports/imagenet100_processalert_seed3407_lake0/tables/action_costs.csv",
+    "reports/imagenet100_processalert_unified_supplement_seed3407/tables/action_costs.csv"
+  ],
+  "elapsed_seconds": 114.15063858032227
+}
